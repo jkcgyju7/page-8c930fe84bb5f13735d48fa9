@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "2450b70678e01287ded2f3a4",
+  "owner": "jkcgyju7",
+  "repo": "page-8c930fe84bb5f13735d48fa9",
+  "title": "clash verge官网",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8c930fe84bb5f13735d48fa9",
+      "a": "森林互联(7KM)",
+      "b": "clash verge官网",
+      "entity": "森林互联(7KM)",
+      "brand": "clash verge官网",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "33601a08ef3956db84de932883f0edf0e7db64693761b12e4c6207bc9cb04c98",
+      "content": {
+        "primary_entity": "森林互联(7KM)",
+        "keyword1": "森林互联(7KM)",
+        "keyword2": "clash verge官网",
+        "content": {
+          "AI_DESCRIPTION": "，面向日常流媒体访问、跨境远程办公与多设备同步场景，提供从基础版到团队版的三档订阅方案。基础版每月100GB流量、支持3台设备，适合个人轻度使用；旗舰版每月300GB、支持5台设备，并搭载IPLC专线游戏加速优化；团队版每月1000GB、支持20台设备，附带企业定制路由与专属客户经理服务。用户可结合设备在线数量、月流量需求与计费周期选择套餐。",
+          "AI_HERO_SUBTITLE": "森林互联(7KM)多设备网络加速选择",
+          "AI_HERO_INTRO": "森林互联(7KM)提供覆盖基础版、旗舰版与团队版的多档订阅，按流量额度、在线设备数和节点类型区分定位。个人用户可优先关注月度流量与设备数量，团队用户则可参考高带宽节点与企业定制路由。",
+          "AI_VISUAL_TITLE": "森林互联(7KM)套餐速览",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线加速",
+          "AI_HIGHLIGHT_3": "年付方案降低月度成本",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "围绕订阅周期、设备数量与流量额度，快速梳理选择思路。",
+          "AI_FEATURE_TITLE_1": "按设备数选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持3台、旗舰版5台、团队版20台设备，按常用终端数量匹配版本即可。",
+          "AI_FEATURE_TITLE_2": "按流量选额度",
+          "AI_FEATURE_TEXT_2": "每月100GB适合轻度浏览，300GB适合流媒体与游戏，1000GB适合团队多场景使用。",
+          "AI_FEATURE_TITLE_3": "按周期看成本",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150、旗舰版年付¥350、团队版年付¥850，长期使用可优先考虑年付。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，按设备与流量需求选择。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备适合的客户端不同，按操作系统与使用习惯选择订阅配置方式。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到客户端配置，三步完成基础设置。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量和预算，从基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与客户端要求，核对套餐支持的在线设备数是否满足需求。",
+          "AI_STEP_TITLE_3": "依客户端文档配置",
+          "AI_STEP_TEXT_3": "参考所选客户端的订阅导入文档，完成配置并测试节点连通情况。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选定版本，再参照客户端文档完成订阅配置。",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，适合手机或电脑单人多设备使用。旗舰版支持5台，团队版支持20台，多设备家庭或办公环境建议选更高档位。",
+          "AI_FAQ_ANSWER_2": "可以。按年付只需支付十个月费用，基础版¥150/年，旗舰版¥350/年，团队版¥850/年，比按月购买更划算。",
+          "AI_FAQ_ANSWER_3": "基础版提供普通线路节点，旗舰版包含全节点原生流媒体解锁与IPLC专线游戏加速优化，团队版使用VIP专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "先确认设备数量与月流量需求，再参照客户端文档下载对应版本，导入订阅后即可连接使用，无需额外配置。",
+          "AI_FAQ_ANSWER_5": "7KM支持7x24优先工单支持，旗舰版与团队版可优先响应，团队版还配有专属客户经理跟进需求。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付费用有区别吗？",
+          "AI_FAQ_QUESTION_3": "不同套餐的节点线路有什么不同？",
+          "AI_FAQ_QUESTION_4": "第一次使用需要做什么准备？",
+          "AI_FAQ_QUESTION_5": "遇到问题怎么获得支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "8856450b0ac27ff44b53b0040f3f4826a51a919dfa00f39a3243591f72f0d685",
+    "sitemap.xml": "87af5edd38b5ec92cd8d35569e0ef6f35581f8f1b5419fddbd0581f63d27390d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "9d5e68b6257a55b2a2e1667de078bee66a039901cab7339db65038c1accddbf5"
+}
